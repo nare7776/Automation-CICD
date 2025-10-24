@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-23T11:20:26 IST" name="Suite" finished-at="2025-10-23T11:20:37 IST" duration-ms="11176">
+    <groups>
+    </groups>
+    <test started-at="2025-10-23T11:20:26 IST" name="chromeTest" finished-at="2025-10-23T11:20:35 IST" duration-ms="8800">
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@6ed3ccb2]" started-at="2025-10-23T11:20:26 IST" name="setup" finished-at="2025-10-23T11:20:29 IST" duration-ms="3384" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@6ed3ccb2]" started-at="2025-10-23T11:20:30 IST" name="verify_account_Registration" finished-at="2025-10-23T11:20:35 IST" duration-ms="5097" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_Registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@6ed3ccb2]" started-at="2025-10-23T11:20:35 IST" name="teardown" finished-at="2025-10-23T11:20:35 IST" duration-ms="259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- chromeTest -->
+    <test started-at="2025-10-23T11:20:26 IST" name="edgeTest" finished-at="2025-10-23T11:20:37 IST" duration-ms="10930">
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@63475ace]" started-at="2025-10-23T11:20:26 IST" name="setup" finished-at="2025-10-23T11:20:34 IST" duration-ms="7416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@63475ace]" started-at="2025-10-23T11:20:34 IST" name="verify_account_Registration" finished-at="2025-10-23T11:20:37 IST" duration-ms="3013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_Registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@63475ace]" started-at="2025-10-23T11:20:37 IST" name="teardown" finished-at="2025-10-23T11:20:37 IST" duration-ms="477" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- edgeTest -->
+    <test started-at="2025-10-23T11:20:26 IST" name="firefoxTest" finished-at="2025-10-23T11:20:37 IST" duration-ms="11176">
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@22fcf7ab]" started-at="2025-10-23T11:20:26 IST" name="setup" finished-at="2025-10-23T11:20:32 IST" duration-ms="5718" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[firefox]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verify_account_Registration()[pri:0, instance:testCases.TC001_AccountRegistrationTest@22fcf7ab]" started-at="2025-10-23T11:20:32 IST" name="verify_account_Registration" finished-at="2025-10-23T11:20:35 IST" duration-ms="3583" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_account_Registration -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@22fcf7ab]" started-at="2025-10-23T11:20:35 IST" name="teardown" finished-at="2025-10-23T11:20:37 IST" duration-ms="1861" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- firefoxTest -->
+  </suite> <!-- Suite -->
+</testng-results>
